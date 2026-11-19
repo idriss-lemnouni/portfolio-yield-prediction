@@ -1,0 +1,16 @@
+{
+  "title": "North African wheat yield forecast",
+  "subtitle": "Explore March-cutoff hindcasts across four countries and the 2019–2023 holdout.",
+  "input": "forecasts.csv",
+  "group": "country",
+  "group_label": "Country",
+  "x": "year",
+  "temporal": true,
+  "values": {
+    "yield_t_ha": "Observed yield (t/ha)",
+    "prediction": "Forecast (t/ha)",
+    "low": "Calibrated lower bound (t/ha)",
+    "high": "Calibrated upper bound (t/ha)",
+    "residual": "Observed minus forecast (t/ha)"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "selected": "Boosted climate",
+  "sizes": [
+    128,
+    20,
+    20
+  ],
+  "scores": [
+    {
+      "country": "Pooled",
+      "model": "History median",
+      "mae_t_ha": 0.336435028,
+      "n": 20
+    },
+    {
+      "country": "Algeria",
+      "model": "History median",
+      "mae_t_ha": 0.22859997999999998,
+      "n": 5
+    },
+    {
+      "country": "Egypt",
+      "model": "History median",
+      "mae_t_ha": 0.21804006000000004,
+      "n": 5
+    },
+    {
+      "country": "Morocco",
+      "model": "History median",
+      "mae_t_ha": 0.620800032,
+      "n": 5
+    },
+    {
+      "country": "Tunisia",
+      "model": "History median",
+      "mae_t_ha": 0.27830004,
+      "n": 5
+    },
+    {
+      "country": "Pooled",
+      "model": "Ridge history",
+      "mae_t_ha": 0.3758882331525951,
+      "n": 20
+    },
+    {
+      "country": "Algeria",
+      "model": "Ridge history",
+      "mae_t_ha": 0.28940654118785536,
+      "n": 5
+    },
+    {
+      "country": "Egypt",
+      "model": "Ridge history",
+      "mae_t_ha": 0.1775994410864426,
+      "n": 5
+    },
+    {
+      "country": "Morocco",
+      "model": "Ridge history",
+      "mae_t_ha": 0.7547759537650544,
+      "n": 5
+    },
+    {
+      "country": "Tunisia",
+      "model": "Ridge history",
+      "mae_t_ha": 0.2817709965710281,
+      "n": 5
+    },
+    {
+      "country": "Pooled",
+      "model": "Ridge climate",
+      "mae_t_ha": 0.35449249351856293,
+      "n": 20
+    },
+    {
+      "country": "Algeria",
+      "model": "Ridge climate",
+      "mae_t_ha": 0.2468598036757191,
+      "n": 5
+    },
+    {
+      "country": "Egypt",
+      "model": "Ridge climate",
+      "mae_t_ha": 0.18676958088639334,
+      "n": 5
+    },
+    {
+      "country": "Morocco",
+      "model": "Ridge climate",
+      "mae_t_ha": 0.7446358217646001,
+      "n": 5
+    },
+    {
+      "country": "Tunisia",
+      "model": "Ridge climate",
+      "mae_t_ha": 0.23970476774753918,
+      "n": 5
+    },
+    {
+      "country": "Pooled",
+      "model": "Boosted climate",
+      "mae_t_ha": 0.2576927902329572,
+      "n": 20
+    },
+    {
+      "country": "Algeria",
+      "model": "Boosted climate",
+      "mae_t_ha": 0.1305808535871648,
+      "n": 5
+    },
+    {
+      "country": "Egypt",
+      "model": "Boosted climate",
+      "mae_t_ha": 0.2353119118119711,
+      "n": 5
+    },
+    {
+      "country": "Morocco",
+      "model": "Boosted climate",
+      "mae_t_ha": 0.4594550966064306,
+      "n": 5
+    },
+    {
+      "country": "Tunisia",
+      "model": "Boosted climate",
+      "mae_t_ha": 0.20542329892626254,
+      "n": 5
+    }
+  ],
+  "calibration_mae": {
+    "History median": 0.33154006,
+    "Ridge history": 0.36071448698124836,
+    "Ridge climate": 0.3774467000302346,
+    "Boosted climate": 0.29532687388705964
+  },
+  "calibration_radius_t_ha": 0.6112550179884995,
+  "empirical_coverage": 0.9
+}
